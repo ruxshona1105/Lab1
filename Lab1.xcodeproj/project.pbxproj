@@ -8,10 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		EBFC8CF42E5D881800145278 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFC8CF32E5D881800145278 /* main.cpp */; };
+		EBFC8D012E5D951A00145278 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFC8D002E5D951A00145278 /* main.cpp */; };
+		EBFC8D0C2E5D972400145278 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFC8D0B2E5D972400145278 /* main.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		EBFC8CEE2E5D881800145278 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		EBFC8CFC2E5D951A00145278 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		EBFC8D072E5D972400145278 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = /usr/share/man/man1/;
@@ -25,10 +45,28 @@
 /* Begin PBXFileReference section */
 		EBFC8CF02E5D881800145278 /* Lab1 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Lab1; sourceTree = BUILT_PRODUCTS_DIR; };
 		EBFC8CF32E5D881800145278 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		EBFC8CFE2E5D951A00145278 /* Problem2 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Problem2; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBFC8D002E5D951A00145278 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		EBFC8D092E5D972400145278 /* Problem3 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Problem3; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBFC8D0B2E5D972400145278 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		EBFC8CED2E5D881800145278 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBFC8CFB2E5D951A00145278 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBFC8D062E5D972400145278 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -42,6 +80,8 @@
 			isa = PBXGroup;
 			children = (
 				EBFC8CF22E5D881800145278 /* Lab1 */,
+				EBFC8CFF2E5D951A00145278 /* Problem2 */,
+				EBFC8D0A2E5D972400145278 /* Problem3 */,
 				EBFC8CF12E5D881800145278 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -50,6 +90,8 @@
 			isa = PBXGroup;
 			children = (
 				EBFC8CF02E5D881800145278 /* Lab1 */,
+				EBFC8CFE2E5D951A00145278 /* Problem2 */,
+				EBFC8D092E5D972400145278 /* Problem3 */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -60,6 +102,22 @@
 				EBFC8CF32E5D881800145278 /* main.cpp */,
 			);
 			path = Lab1;
+			sourceTree = "<group>";
+		};
+		EBFC8CFF2E5D951A00145278 /* Problem2 */ = {
+			isa = PBXGroup;
+			children = (
+				EBFC8D002E5D951A00145278 /* main.cpp */,
+			);
+			path = Problem2;
+			sourceTree = "<group>";
+		};
+		EBFC8D0A2E5D972400145278 /* Problem3 */ = {
+			isa = PBXGroup;
+			children = (
+				EBFC8D0B2E5D972400145278 /* main.cpp */,
+			);
+			path = Problem3;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -82,6 +140,40 @@
 			productReference = EBFC8CF02E5D881800145278 /* Lab1 */;
 			productType = "com.apple.product-type.tool";
 		};
+		EBFC8CFD2E5D951A00145278 /* Problem2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EBFC8D022E5D951A00145278 /* Build configuration list for PBXNativeTarget "Problem2" */;
+			buildPhases = (
+				EBFC8CFA2E5D951A00145278 /* Sources */,
+				EBFC8CFB2E5D951A00145278 /* Frameworks */,
+				EBFC8CFC2E5D951A00145278 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Problem2;
+			productName = Problem2;
+			productReference = EBFC8CFE2E5D951A00145278 /* Problem2 */;
+			productType = "com.apple.product-type.tool";
+		};
+		EBFC8D082E5D972400145278 /* Problem3 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EBFC8D0D2E5D972400145278 /* Build configuration list for PBXNativeTarget "Problem3" */;
+			buildPhases = (
+				EBFC8D052E5D972400145278 /* Sources */,
+				EBFC8D062E5D972400145278 /* Frameworks */,
+				EBFC8D072E5D972400145278 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Problem3;
+			productName = Problem3;
+			productReference = EBFC8D092E5D972400145278 /* Problem3 */;
+			productType = "com.apple.product-type.tool";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -92,6 +184,12 @@
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					EBFC8CEF2E5D881800145278 = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					EBFC8CFD2E5D951A00145278 = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					EBFC8D082E5D972400145278 = {
 						CreatedOnToolsVersion = 15.0.1;
 					};
 				};
@@ -110,6 +208,8 @@
 			projectRoot = "";
 			targets = (
 				EBFC8CEF2E5D881800145278 /* Lab1 */,
+				EBFC8CFD2E5D951A00145278 /* Problem2 */,
+				EBFC8D082E5D972400145278 /* Problem3 */,
 			);
 		};
 /* End PBXProject section */
@@ -120,6 +220,22 @@
 			buildActionMask = 2147483647;
 			files = (
 				EBFC8CF42E5D881800145278 /* main.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBFC8CFA2E5D951A00145278 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBFC8D012E5D951A00145278 /* main.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBFC8D052E5D972400145278 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBFC8D0C2E5D972400145278 /* main.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -257,6 +373,38 @@
 			};
 			name = Release;
 		};
+		EBFC8D032E5D951A00145278 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		EBFC8D042E5D951A00145278 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		EBFC8D0E2E5D972400145278 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		EBFC8D0F2E5D972400145278 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -274,6 +422,24 @@
 			buildConfigurations = (
 				EBFC8CF82E5D881800145278 /* Debug */,
 				EBFC8CF92E5D881800145278 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EBFC8D022E5D951A00145278 /* Build configuration list for PBXNativeTarget "Problem2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBFC8D032E5D951A00145278 /* Debug */,
+				EBFC8D042E5D951A00145278 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EBFC8D0D2E5D972400145278 /* Build configuration list for PBXNativeTarget "Problem3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBFC8D0E2E5D972400145278 /* Debug */,
+				EBFC8D0F2E5D972400145278 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
